@@ -1,0 +1,24 @@
+{
+  "name": "com.sdasd.polynomial-roots",
+  "displayName": "Polynomial Roots",
+  "version": "0.1.0",
+  "unity": "2022.3",
+  "description": "Bounded real polynomial roots: approximate reusable workspace and exact binary64 Sturm enclosures. Pure C#.",
+  "license": "MIT",
+  "author": {
+    "name": "sdssdsdsddss",
+    "url": "https://github.com/sdssdsdsddss"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sdssdsdsddss/unity-polynomial-roots.git"
+  },
+  "documentationUrl": "https://github.com/sdssdsdsddss/unity-polynomial-roots#readme",
+  "samples": [
+    {
+      "displayName": "Quick Start",
+      "description": "Minimal Unity integration example",
+      "path": "Samples~/Quick Start"
+    }
+  ]
+}

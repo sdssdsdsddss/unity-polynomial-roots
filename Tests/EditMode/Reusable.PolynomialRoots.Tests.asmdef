@@ -1,0 +1,13 @@
+{
+  "name": "Reusable.PolynomialRoots.Tests",
+  "references": [
+    "Reusable.PolynomialRoots"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": false
+}
